@@ -1,0 +1,39 @@
+body{
+    font-family: 16px 'Times New Roman', Times, serif;
+    background: #d2d2c1 url('imagens/fundo.png');
+}
+#principal{
+    width: 900px;
+    
+}
+#conteudo{
+        background-color: #e8e8d9;
+        padding: 10px;
+}
+#rodape{
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.navegacao{
+    background-color: rgb(192, 192, 162);
+    padding: 20px;
+}
+a{
+    padding: 5px;
+    font-weight: bold;
+    color: rgb(39, 30, 96);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+a:hover{
+    color: rgb(23, 149, 158);
+}
+h1{
+    color: #828271;
+    font-size: 1.2em;
+}
+.img-campanha{
+    border: 10px solid #c3c3e0;
+}
